@@ -1,0 +1,168 @@
+2025-08-12 20:12:49,706 - INFO - 找到 370 个 Fabric mod
+2025-08-12 20:12:49,707 - INFO - 处理 mod: Fabric Seasons拓展 fabric-seasons-extras--BETA120 (版本: 1.3.2)
+2025-08-12 20:12:50,187 - WARNING - CurseForge 搜索失败: 403
+2025-08-12 20:12:52,923 - WARNING - 未找到 Fabric Seasons拓展 fabric-seasons-extras--BETA120 的 Forge 版本
+2025-08-12 20:12:53,924 - INFO - 处理 mod: FTB 团队 ftb-teams-fabric (版本: 2001.3.1)
+2025-08-12 20:12:59,256 - WARNING - CurseForge 搜索失败: 403
+2025-08-12 20:13:06,547 - WARNING - 未找到 FTB 团队 ftb-teams-fabric 的 Forge 版本
+2025-08-12 20:13:07,548 - INFO - 处理 mod: FTB任务 ftb-quests-fabric (版本: 2001.4.14)
+2025-08-12 20:13:07,895 - WARNING - CurseForge 搜索失败: 403
+2025-08-12 20:13:13,643 - WARNING - 未找到 FTB任务 ftb-quests-fabric 的 Forge 版本
+2025-08-12 20:13:14,643 - INFO - 处理 mod: JEI药水效果 jeed-120--fabric (版本: 2.2.5)
+2025-08-12 20:13:20,039 - WARNING - CurseForge 搜索失败: 403
+2025-08-12 20:13:20,795 - WARNING - 未找到 JEI药水效果 jeed-120--fabric 的 Forge 版本
+2025-08-12 20:13:21,795 - INFO - 处理 mod: Macaw的屋顶 mcw-roofs--mcfabric (版本: 2.3.2)
+2025-08-12 20:13:27,132 - WARNING - CurseForge 搜索失败: 403
+2025-08-12 20:13:32,776 - WARNING - 未找到 Macaw的屋顶 mcw-roofs--mcfabric 的 Forge 版本
+2025-08-12 20:13:33,777 - INFO - 处理 mod: Macaw的栅栏与墙 mcw-fences--fabric (版本: 1.2.0)
+2025-08-12 20:13:39,127 - WARNING - CurseForge 搜索失败: 403
+2025-08-12 20:13:40,512 - WARNING - 未找到 Macaw的栅栏与墙 mcw-fences--fabric 的 Forge 版本
+2025-08-12 20:13:41,513 - INFO - 处理 mod: Macaw的桥梁 mcw-bridges--mcfabric (版本: 3.1.0)
+2025-08-12 20:13:41,861 - WARNING - CurseForge 搜索失败: 403
+2025-08-12 20:13:42,827 - WARNING - 未找到 Macaw的桥梁 mcw-bridges--mcfabric 的 Forge 版本
+2025-08-12 20:13:43,828 - INFO - 处理 mod: Macaw的画 mcw-paintings--fabric (版本: 1.0.5)
+2025-08-12 20:13:49,175 - WARNING - CurseForge 搜索失败: 403
+2025-08-12 20:13:49,939 - WARNING - 未找到 Macaw的画 mcw-paintings--fabric 的 Forge 版本
+2025-08-12 20:13:50,939 - INFO - 处理 mod: Macaw的窗户 mcw-windows--fabric (版本: 2.4.0)
+2025-08-12 20:13:51,280 - WARNING - CurseForge 搜索失败: 403
+2025-08-12 20:18:02,856 - INFO - 找到 370 个 Fabric mod
+2025-08-12 20:18:02,857 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:18:03,358 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:18:03,859 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:18:04,360 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:18:13,981 - INFO - 找到 370 个 Fabric mod
+2025-08-12 20:22:06,606 - INFO - 找到 370 个 Fabric mod
+2025-08-12 20:23:09,676 - INFO - 找到 370 个 Fabric mod
+2025-08-12 20:23:27,193 - INFO - 正在下载 Modrinth mod: FTBQuestsOptimizer-forge-2.0.5-1.20.1.jar
+2025-08-12 20:23:32,311 - INFO - 成功下载: FTBQuestsOptimizer-forge-2.0.5-1.20.1.jar
+2025-08-12 20:23:43,087 - INFO - 正在下载 Modrinth mod: mcw-roofs-2.3.2-mc1.21.8forge.jar
+2025-08-12 20:23:43,400 - INFO - 成功下载: mcw-roofs-2.3.2-mc1.21.8forge.jar
+2025-08-12 20:23:46,506 - INFO - 正在下载 Modrinth mod: mcw-fences-1.2.0-1.21.8forge.jar
+2025-08-12 20:23:51,743 - INFO - 成功下载: mcw-fences-1.2.0-1.21.8forge.jar
+2025-08-12 20:24:00,210 - INFO - 正在下载 Modrinth mod: mcw-bridges-3.1.0-mc1.21.8forge.jar
+2025-08-12 20:24:00,409 - INFO - 成功下载: mcw-bridges-3.1.0-mc1.21.8forge.jar
+2025-08-12 20:24:10,881 - INFO - 正在下载 Modrinth mod: mcw-paintings-1.0.5-1.21.8forge.jar
+2025-08-12 20:24:15,996 - INFO - 成功下载: mcw-paintings-1.0.5-1.21.8forge.jar
+2025-08-12 20:24:33,885 - INFO - 正在下载 Modrinth mod: mcw-windows-2.4.0-mc1.21.8forge.jar
+2025-08-12 20:24:34,400 - INFO - 成功下载: mcw-windows-2.4.0-mc1.21.8forge.jar
+2025-08-12 20:25:20,549 - ERROR - 搜索 YDM的武器大师 weaponmaster-client-only 时出错: HTTPSConnectionPool(host='api.modrinth.com', port=443): Read timed out. (read timeout=10)
+2025-08-12 20:25:32,579 - INFO - 正在下载 Modrinth mod: YungsBetterNetherFortresses-1.21.1-Forge-3.1.5.jar
+2025-08-12 20:25:32,774 - INFO - 成功下载: YungsBetterNetherFortresses-1.21.1-Forge-3.1.5.jar
+2025-08-12 20:25:46,193 - INFO - 正在下载 Modrinth mod: YungsBetterJungleTemples-1.21.1-Forge-3.1.2.jar
+2025-08-12 20:25:46,386 - INFO - 成功下载: YungsBetterJungleTemples-1.21.1-Forge-3.1.2.jar
+2025-08-12 20:25:47,728 - INFO - 正在下载 Modrinth mod: YungsBetterDungeons-1.21.1-Forge-5.1.4.jar
+2025-08-12 20:25:47,979 - INFO - 成功下载: YungsBetterDungeons-1.21.1-Forge-5.1.4.jar
+2025-08-12 20:27:40,635 - INFO - 找到 370 个 Fabric mod
+2025-08-12 20:27:40,636 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:27:41,137 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:27:41,638 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:28:47,732 - INFO - 找到 370 个 Fabric mod
+2025-08-12 20:28:47,733 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:28:48,234 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:28:48,735 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:28:49,236 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:28:49,737 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:28:50,238 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:51:02,599 - INFO - 找到 370 个 Fabric mod
+2025-08-12 20:51:45,533 - INFO - 找到 370 个 Fabric mod
+2025-08-12 20:52:07,229 - INFO - 正在下载 Modrinth mod: FTBQuestsOptimizer-forge-2.0.5-1.20.1.jar
+2025-08-12 20:52:12,364 - INFO - 成功下载: FTBQuestsOptimizer-forge-2.0.5-1.20.1.jar
+2025-08-12 20:52:25,877 - INFO - 正在下载 Modrinth mod: mcw-roofs-2.3.2-mc1.21.8forge.jar
+2025-08-12 20:52:31,256 - INFO - 成功下载: mcw-roofs-2.3.2-mc1.21.8forge.jar
+2025-08-12 20:52:32,791 - INFO - 正在下载 Modrinth mod: mcw-fences-1.2.0-1.21.8forge.jar
+2025-08-12 20:52:37,967 - INFO - 成功下载: mcw-fences-1.2.0-1.21.8forge.jar
+2025-08-12 20:52:39,334 - INFO - 正在下载 Modrinth mod: mcw-bridges-3.1.0-mc1.21.8forge.jar
+2025-08-12 20:52:39,571 - INFO - 成功下载: mcw-bridges-3.1.0-mc1.21.8forge.jar
+2025-08-12 20:52:45,873 - INFO - 正在下载 Modrinth mod: mcw-paintings-1.0.5-1.21.8forge.jar
+2025-08-12 20:52:51,032 - INFO - 成功下载: mcw-paintings-1.0.5-1.21.8forge.jar
+2025-08-12 20:53:25,109 - INFO - 找到 370 个 Fabric mod
+2025-08-12 20:53:25,110 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:53:25,611 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:53:26,112 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:53:26,614 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:53:27,115 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:53:27,616 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:53:28,117 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:53:28,619 - WARNING - 未设置 CurseForge API 密钥，跳过 CurseForge 搜索
+2025-08-12 20:53:42,270 - INFO - 找到 370 个 Fabric mod
+2025-08-12 21:01:26,869 - INFO - 找到 370 个 Fabric mod
+2025-08-12 21:01:37,724 - INFO - 正在下载 CurseForge mod: ftb-teams-forge-2001.3.1.jar
+2025-08-12 21:01:39,511 - INFO - 成功下载: ftb-teams-forge-2001.3.1.jar
+2025-08-12 21:01:46,428 - INFO - 正在下载 CurseForge mod: ftb-quests-forge-2001.4.14.jar
+2025-08-12 21:01:53,972 - INFO - 成功下载: ftb-quests-forge-2001.4.14.jar
+2025-08-12 21:02:24,540 - INFO - 正在下载 CurseForge mod: mcw-roofs-2.3.2-mc1.20.1forge.jar
+2025-08-12 21:02:26,565 - INFO - 成功下载: mcw-roofs-2.3.2-mc1.20.1forge.jar
+2025-08-12 21:02:38,881 - INFO - 正在下载 CurseForge mod: mcw-fences-1.2.0-1.20.1forge.jar
+2025-08-12 21:02:45,489 - INFO - 成功下载: mcw-fences-1.2.0-1.20.1forge.jar
+2025-08-12 21:02:47,361 - INFO - 正在下载 CurseForge mod: mcw-bridges-3.1.0-mc1.20.1forge.jar
+2025-08-12 21:02:54,146 - INFO - 成功下载: mcw-bridges-3.1.0-mc1.20.1forge.jar
+2025-08-12 21:03:01,451 - INFO - 正在下载 CurseForge mod: mcw-paintings-1.0.5-1.20.1forge.jar
+2025-08-12 21:03:07,682 - INFO - 成功下载: mcw-paintings-1.0.5-1.20.1forge.jar
+2025-08-12 21:03:14,093 - INFO - 正在下载 CurseForge mod: mcw-windows-2.4.0-1.20.1forge.jar
+2025-08-12 21:03:15,917 - INFO - 成功下载: mcw-windows-2.4.0-1.20.1forge.jar
+2025-08-12 21:03:40,887 - ERROR - CurseForge 搜索 Xaero的世界地图 XaerosWorldMap 时出错: HTTPSConnectionPool(host='api.curseforge.com', port=443): Read timed out. (read timeout=10)
+2025-08-12 21:04:20,428 - INFO - 正在下载 CurseForge mod: YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar
+2025-08-12 21:04:22,132 - INFO - 成功下载: YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar
+2025-08-12 21:04:29,085 - INFO - 正在下载 CurseForge mod: YungsBetterJungleTemples-1.20-Forge-2.0.5.jar
+2025-08-12 21:04:41,385 - INFO - 成功下载: YungsBetterJungleTemples-1.20-Forge-2.0.5.jar
+2025-08-12 21:04:43,790 - INFO - 正在下载 CurseForge mod: YungsBetterDungeons-1.20-Forge-4.0.4.jar
+2025-08-12 21:04:50,488 - INFO - 成功下载: YungsBetterDungeons-1.20-Forge-4.0.4.jar
+2025-08-12 21:04:57,671 - INFO - 正在下载 CurseForge mod: YungsBetterEndIsland-1.20-Forge-2.0.6.jar
+2025-08-12 21:04:59,199 - INFO - 成功下载: YungsBetterEndIsland-1.20-Forge-2.0.6.jar
+2025-08-12 21:05:05,593 - INFO - 正在下载 CurseForge mod: YungsBetterDesertTemples-1.20-Forge-3.0.3.jar
+2025-08-12 21:05:07,274 - INFO - 成功下载: YungsBetterDesertTemples-1.20-Forge-3.0.3.jar
+2025-08-12 21:05:13,872 - INFO - 正在下载 CurseForge mod: YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar
+2025-08-12 21:05:21,006 - INFO - 成功下载: YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar
+2025-08-12 21:05:38,990 - INFO - 正在下载 CurseForge mod: netherportalfix-forge-1.20-13.0.1.jar
+2025-08-12 21:05:40,244 - INFO - 成功下载: netherportalfix-forge-1.20-13.0.1.jar
+2025-08-12 21:05:58,047 - INFO - 正在下载 CurseForge mod: ecologics-forge-1.20.1-2.2.2.jar
+2025-08-12 21:06:00,039 - INFO - 成功下载: ecologics-forge-1.20.1-2.2.2.jar
+2025-08-12 21:06:45,774 - INFO - 正在下载 CurseForge mod: waystones-forge-1.20.1-14.1.17.jar
+2025-08-12 21:06:47,476 - INFO - 成功下载: waystones-forge-1.20.1-14.1.17.jar
+2025-08-12 21:06:48,859 - INFO - 正在下载 CurseForge mod: Croptopia-1.20.1-FORGE-3.0.4.jar
+2025-08-12 21:06:51,221 - INFO - 成功下载: Croptopia-1.20.1-FORGE-3.0.4.jar
+2025-08-12 21:07:05,691 - INFO - 正在下载 CurseForge mod: StarterKit-0.9.0.zip
+2025-08-12 21:07:11,968 - INFO - 成功下载: StarterKit-0.9.0.zip
+2025-08-12 21:13:42,014 - INFO - 找到 370 个 Fabric mod
+2025-08-12 21:13:43,539 - INFO - 正在下载 CurseForge mod: SereneSeasons-forge-1.20.1-9.1.0.2.jar
+2025-08-12 21:13:45,009 - INFO - 成功下载: SereneSeasons-forge-1.20.1-9.1.0.2.jar
+2025-08-12 21:13:52,957 - INFO - 正在下载 CurseForge mod: ftb-teams-forge-2001.3.1.jar
+2025-08-12 21:14:00,109 - INFO - 成功下载: ftb-teams-forge-2001.3.1.jar
+2025-08-12 21:14:17,140 - INFO - 正在下载 CurseForge mod: ftb-quests-forge-2001.4.14.jar
+2025-08-12 21:14:23,925 - INFO - 成功下载: ftb-quests-forge-2001.4.14.jar
+2025-08-12 21:14:37,743 - INFO - 正在下载 CurseForge mod: jei-1.20.1-forge-15.20.0.112.jar
+2025-08-12 21:14:39,753 - INFO - 成功下载: jei-1.20.1-forge-15.20.0.112.jar
+2025-08-12 21:14:47,066 - INFO - 正在下载 CurseForge mod: mcw-bridges-3.1.0-mc1.20.1forge.jar
+2025-08-12 21:14:48,768 - INFO - 成功下载: mcw-bridges-3.1.0-mc1.20.1forge.jar
+2025-08-12 21:15:05,579 - INFO - 跳过已下载的 mod: mcw-bridges-3.1.0-mc1.20.1forge.jar
+2025-08-12 21:15:11,608 - INFO - 跳过已下载的 mod: mcw-bridges-3.1.0-mc1.20.1forge.jar
+2025-08-12 21:15:12,834 - INFO - 跳过已下载的 mod: mcw-bridges-3.1.0-mc1.20.1forge.jar
+2025-08-12 21:15:24,552 - INFO - 跳过已下载的 mod: mcw-bridges-3.1.0-mc1.20.1forge.jar
+2025-08-12 21:15:31,044 - INFO - 正在下载 CurseForge mod: RoughlyEnoughItems-20.0.811-neoforge.jar
+2025-08-12 21:15:39,133 - INFO - 成功下载: RoughlyEnoughItems-20.0.811-neoforge.jar
+2025-08-12 21:15:46,072 - INFO - 正在下载 CurseForge mod: Xaeros_Minimap_25.2.10_Forge_1.20.jar
+2025-08-12 21:15:53,184 - INFO - 成功下载: Xaeros_Minimap_25.2.10_Forge_1.20.jar
+2025-08-12 21:16:00,294 - INFO - 跳过已下载的 mod: Xaeros_Minimap_25.2.10_Forge_1.20.jar
+2025-08-12 21:16:08,164 - INFO - 正在下载 CurseForge mod: weaponmaster_ydm-forge-1.20.1-4.2.3.jar
+2025-08-12 21:16:09,529 - INFO - 成功下载: weaponmaster_ydm-forge-1.20.1-4.2.3.jar
+2025-08-12 21:16:27,421 - INFO - 正在下载 CurseForge mod: YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar
+2025-08-12 21:16:29,118 - INFO - 成功下载: YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar
+2025-08-12 21:16:39,628 - ERROR - CurseForge 搜索 yungs-better-jungle-temples 时出错: HTTPSConnectionPool(host='api.curseforge.com', port=443): Read timed out. (read timeout=10)
+2025-08-12 21:16:56,963 - INFO - 正在下载 CurseForge mod: YungsApi-1.20-Forge-4.0.6.jar
+2025-08-12 21:16:58,632 - INFO - 成功下载: YungsApi-1.20-Forge-4.0.6.jar
+2025-08-12 21:17:05,692 - INFO - 正在下载 CurseForge mod: YungsBetterDungeons-1.20-Forge-4.0.4.jar
+2025-08-12 21:17:17,513 - INFO - 成功下载: YungsBetterDungeons-1.20-Forge-4.0.4.jar
+2025-08-12 21:17:25,408 - INFO - 正在下载 CurseForge mod: YungsBetterEndIsland-1.20-Forge-2.0.6.jar
+2025-08-12 21:17:32,031 - INFO - 成功下载: YungsBetterEndIsland-1.20-Forge-2.0.6.jar
+2025-08-12 21:17:39,368 - INFO - 正在下载 CurseForge mod: YungsBetterDesertTemples-1.20-Forge-3.0.3.jar
+2025-08-12 21:17:46,079 - INFO - 成功下载: YungsBetterDesertTemples-1.20-Forge-3.0.3.jar
+2025-08-12 21:17:47,404 - INFO - 正在下载 CurseForge mod: YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar
+2025-08-12 21:17:49,255 - INFO - 成功下载: YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar
+2025-08-12 21:18:08,907 - INFO - 正在下载 CurseForge mod: netherportalfix-forge-1.20-13.0.1.jar
+2025-08-12 21:18:15,403 - INFO - 成功下载: netherportalfix-forge-1.20-13.0.1.jar
+2025-08-12 21:18:32,271 - INFO - 正在下载 CurseForge mod: ecologics-forge-1.20.1-2.2.2.jar
+2025-08-12 21:18:39,270 - INFO - 成功下载: ecologics-forge-1.20.1-2.2.2.jar
+2025-08-12 21:19:44,588 - INFO - 正在下载 CurseForge mod: waystones-forge-1.20.1-14.1.17.jar
+2025-08-12 21:19:51,165 - INFO - 成功下载: waystones-forge-1.20.1-14.1.17.jar
+2025-08-12 21:19:52,581 - INFO - 正在下载 CurseForge mod: Croptopia-1.20.1-FORGE-3.0.4.jar
+2025-08-12 21:19:54,548 - INFO - 成功下载: Croptopia-1.20.1-FORGE-3.0.4.jar
